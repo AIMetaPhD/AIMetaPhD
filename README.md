@@ -5,9 +5,9 @@ I build practical AI tools and explore how local models and agents can make ever
 <!-- PRODUCT_GALLERY_START -->
 ### 🗂️ [AIMetaPhD Product Gallery](https://aimetaphd.github.io/) · [Source](https://github.com/AIMetaPhD/aimetaphd.github.io)
 
-Browse all **11 verified public tools, templates, and archives** by task, run mode, and honest maturity stage in the interactive web gallery (EN / 中文): **https://aimetaphd.github.io/**
+Browse all **12 verified public tools, templates, and archives** by task, run mode, and honest maturity stage in the interactive web gallery (EN / 中文): **https://aimetaphd.github.io/**
 
-按任务、运行方式与真实发布阶段浏览全部 **11 个公开项目**：**[https://aimetaphd.github.io/](https://aimetaphd.github.io/)**
+按任务、运行方式与真实发布阶段浏览全部 **12 个公开项目**：**[https://aimetaphd.github.io/](https://aimetaphd.github.io/)**
 
 | | | for people |
 |---|---|---|
@@ -26,6 +26,7 @@ Browse all **11 verified public tools, templates, and archives** by task, run mo
 | ⌨️ | [ShortcutSense](https://github.com/AIMetaPhD/ShortcutSense) | Privacy-first macOS menu-bar app that detects repeated app switching, suggests conflict-checked Carbon hotkeys, and measures usage.<br>隐私优先的 macOS 菜单栏应用：统计高频切回的应用，检查热键冲突并通过 Carbon 注册，衡量快捷键实际使用率。<br>[Gallery Dossier](https://aimetaphd.github.io/projects/shortcutsense/) |
 | 🧰 | [relaydesk](https://github.com/AIMetaPhD/relaydesk) | Archived experimental demo: phone/browser UI + outbound-only Node.js worker writing capability results into one JSON case ledger.<br>已归档的实验性 Demo：手机/浏览器发起调试请求，任意 OS 上的出站 Worker 执行并返回同一份 JSON 案件台账。<br>[Gallery Dossier](https://aimetaphd.github.io/projects/relaydesk/) |
 | 💬 | [Awesome ChatGPT Chinese](https://github.com/AIMetaPhD/Awesome-ChatGPT-Chinese) | Historical Chinese-language ChatGPT resource repository (tutorials, browser extensions, editors, and papers; last commit 2023-11-08).<br>早期整理的 ChatGPT 中文教程、插件、编辑器与论文资料仓库（最后提交停留在 2023-11-08）。<br>[Gallery Dossier](https://aimetaphd.github.io/projects/awesome-chatgpt-chinese/) |
+| 🧩 | [Agent Studio](https://github.com/AIMetaPhD/agent-studio-oss) | Local-first workbench to design, natively deploy and verify Subagent / Skill definitions for Claude Code, Codex and Gemini CLI.<br>本地优先的能力设计工作台：采访需求、生成可审阅的 Subagent/Skill 定义，原生部署到 Claude Code、Codex、Gemini CLI，并用真实 CLI 验证。<br>[Gallery Dossier](https://aimetaphd.github.io/projects/agent-studio/) |
 <!-- PRODUCT_GALLERY_END -->
 
 > From AI ideas to useful things | 把 AI 想法做成有用的东西
